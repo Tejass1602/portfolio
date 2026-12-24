@@ -1,29 +1,22 @@
-# Tejas Jahagirdar — Engineering Portfolio
+# Tejas Jahagirdar — Portfolio
 
-> **Boot in. Browse the work.**
+A pixel-art Linux desktop for exploring my electronics, embedded systems, signal processing, and software work. The startup sequence leads to a desktop; open folders to browse projects and profile files.
 
-A pixel-built Linux desktop for exploring electronics and embedded engineering work. Power on, watch systemd come up, log in, then open folders to move through hardware, signals, and software projects.
-
-## Open the workstation
-
-No build step or framework required. Serve the files locally:
+## Run locally
 
 ```sh
 python3 -m http.server 8000
 ```
 
-Open [http://localhost:8000](http://localhost:8000). Click once to select a folder; double-click to open it. The boot sequence can be skipped with `?desktop`.
+Open <http://localhost:8000>. Single-click an entry to select it and double-click to open. Add `?desktop` to skip startup and login.
 
-## What is inside
+## Worktree
 
-| Directory | Work |
-| --- | --- |
-| `Hardware/` | GridGuard power metrology and protection; a laser PRF decoder with an optical receiver and STM32 capture. |
-| `Signal-Processing/` | P.S.Y.D.U.C.K., a dual-microphone speaker diarization pipeline in MATLAB. |
-| `Software/` | A Java building-security system with role-based access control, audit logging, and incident monitoring. |
-| `about.md` | Education, experience, tools, and interests. |
-| `contact.desktop` | GitHub profile and project repositories. |
+- **Hardware:** GridGuard, ExMachina, and a laser PRF decoder with a free-space optical link.
+- **Signal processing:** P.S.Y.D.U.C.K., a dual-microphone speaker diarization pipeline.
+- **Software:** Argus Stream (Linux/V4L2), Avalon (hand-tracked visuals), and a Java building security system.
+- **Profile:** education and experience in `about.md`, interests in `interests.md`, and contact links in `contact.desktop`.
 
-The opening sequence uses selected, privacy-scrubbed entries from an EndeavourOS systemd boot journal. Pixel art sprite credit: [Soiree Games](https://soireegames.itch.io/tech-pixelart).
+The boot journal uses selected entries from an EndeavourOS systemd startup. Pixel sprite credit: [Soiree Games](https://soireegames.itch.io/tech-pixelart).
 
-[GitHub profile](https://github.com/Tejass1602)
+[GitHub profile](https://github.com/Tejass1602) · [Email](mailto:tejasjahagirdar8@gmail.com)
