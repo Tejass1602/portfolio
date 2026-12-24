@@ -1,0 +1,26 @@
+.list-head,.file-row{display:grid;grid-template-columns:34px minmax(200px,.9fr) 160px minmax(260px,1.4fr);align-items:center;column-gap:8px}
+.list-head{padding:6px 8px;border-bottom:1px solid #3e444e;color:#9ca4b0;font:15px var(--pixel)}
+.list-head:before{content:""}
+.file-row{min-height:44px;padding:4px 8px;border-bottom:1px solid #2d323b;color:#cfd2d9;font:19px var(--term)}
+.file-row:hover{background:#ffffff08}
+.file-row.selected{background:#4d456433;outline:1px solid #8472ad;outline-offset:-1px}
+.row-icon{display:grid;place-items:center;width:28px;height:34px}
+.row-icon .folder-icon{transform:scale(.78);transform-origin:center}
+.row-name{min-width:0;display:flex;align-items:center;gap:7px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e1e3e8;font:20px var(--pixel)}
+.row-kind,.row-detail{min-width:0;color:#9da5b1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.slash{color:#9199a5}
+.readme-kicker{color:#92c7ed;font:16px var(--pixel);margin:13px 0 4px}
+.readme .spec-line h2{margin:0 0 2px}
+.readme .spec-line p{margin:0}
+.readme .spec-line a{font:20px var(--term);overflow-wrap:anywhere}
+.file-row .file-icon{flex:0 0 22px}
+.wm{min-height:0}
+.boot{padding:16px 18px}
+.boot-line>span:first-child{color:#8fce86;white-space:pre}
+.boot-line:first-child{opacity:1;animation:none}
+@media(max-width:900px){.list-head,.file-row{grid-template-columns:31px minmax(160px,.9fr) 135px minmax(160px,1.2fr)}.row-detail,.list-head span:last-child{display:none}}
+@media(max-width:640px){.list-head,.file-row{grid-template-columns:28px minmax(0,1fr) 88px;column-gap:7px;padding-left:5px;padding-right:5px}.list-head{font-size:13px}.row-kind{font-size:16px}.row-detail{display:none}.file-row{min-height:42px}.row-name{font-size:18px}.row-icon{width:25px}.wm{min-height:calc(100vh - 155px)}.readme-kicker{font-size:14px}.dock{position:static;transform:none;margin:8px auto 0}}
+
+.boot{padding:22px 26px;overflow:auto}.boot-lines{display:grid;gap:2px}.boot-line{display:grid;grid-template-columns:108px minmax(0,1fr);gap:13px;opacity:0;animation:showline .1s forwards;font:20px/1.28 var(--term)}.boot-time{color:#8fce86;white-space:pre}.boot-line>span:last-child{overflow-wrap:anywhere}@media(max-width:640px){.boot{padding:15px 9px}.boot-line{grid-template-columns:92px minmax(0,1fr);gap:7px;font-size:16px}}
+
+.desktop.booting{visibility:hidden}.boot{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.boot::-webkit-scrollbar{display:none}
