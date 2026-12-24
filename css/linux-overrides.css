@@ -24,3 +24,5 @@
 .boot{padding:22px 26px;overflow:auto}.boot-lines{display:grid;gap:2px}.boot-line{display:grid;grid-template-columns:108px minmax(0,1fr);gap:13px;opacity:0;animation:showline .1s forwards;font:20px/1.28 var(--term)}.boot-time{color:#8fce86;white-space:pre}.boot-line>span:last-child{overflow-wrap:anywhere}@media(max-width:640px){.boot{padding:15px 9px}.boot-line{grid-template-columns:92px minmax(0,1fr);gap:7px;font-size:16px}}
 
 .desktop.booting{visibility:hidden}.boot{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none}.boot::-webkit-scrollbar{display:none}
+
+.boot-skip{position:fixed;right:22px;bottom:18px;z-index:31;border:1px solid #454c59;background:#141820;color:#d5daa9;padding:7px 12px;font:20px var(--term);cursor:pointer;opacity:.9}.boot-skip:hover{color:#fff;background:#252a35}.boot-skip:focus-visible{outline:2px solid #c8e99a}
