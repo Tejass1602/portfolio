@@ -2,6 +2,8 @@
 
 A pixel-art Linux desktop for exploring my electronics, embedded systems, signal processing, and software work. The startup sequence leads to a desktop; open folders to browse projects and profile files.
 
+**Live portfolio:** [portfolio-beige-gamma-8rodgnc9ba.vercel.app](https://portfolio-beige-gamma-8rodgnc9ba.vercel.app)
+
 ## Run locally
 
 ```sh
